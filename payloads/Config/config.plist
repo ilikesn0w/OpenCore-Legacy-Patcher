@@ -2803,7 +2803,7 @@
 				<key>Auxiliary</key>
 				<true/>
 				<key>Name</key>
-				<string>BootKicker.efi</string>
+				<string>Enter Apple Boot Picker</string>
 				<key>Comment</key>
 				<string>BootKicker.efi</string>
 				<key>Enabled</key>
@@ -2825,7 +2825,7 @@
 				<key>Auxiliary</key>
 				<true/>
 				<key>Name</key>
-				<string>OpenShell.efi</string>
+				<string>UEFI shell</string>
 				<key>Comment</key>
 				<string>OpenShell.efi</string>
 				<key>Flavour</key>
